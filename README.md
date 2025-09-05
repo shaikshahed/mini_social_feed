@@ -18,7 +18,7 @@ It integrates APIs, displays cached data, and provides interactive UI for users.
 ## Setup Instructions
 
 1. **Clone the repository**
-   git clone https://github.com/your-username/social-feed-app.git
+   git clone https://github.com/shaikshahed/mini_social_feed.git
    cd social-feed-app
 
 2. **Install dependencies**
